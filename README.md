@@ -11,7 +11,7 @@ The design separates control logic from data processing:
 * **alu.v (Arithmetic Logic Unit):** Executes calculations and generates hardware flags (`negative_flag` for results < 0, `error_flag` for multiplication overflow).
 
 ### Block Diagram
-![System Architecture](diagram.jpg)
+![System Architecture](docs/diagram.jpg)
 
 ## Verification
 The system was verified using a self-checking testbench (`tb_Top.v`). The testbench simulates keypresses and automatically compares the ALU outputs and flags against expected results.
@@ -19,9 +19,9 @@ The system was verified using a self-checking testbench (`tb_Top.v`). The testbe
 ### Testbench Console Output
 The testbench logs `[PASS]` or `[FAIL]` results directly to the console, validating accurate logic and state transitions:
 
-![Testbench Output](test_results.png)
+![Testbench Output](docs/test_results.png)
 
 ### Simulation Waveform
 The following waveform demonstrates successful state transitions, arithmetic operations, and flag assertions (negative result and overflow error):
 
-![Simulation Waveform](waveform.png)
+![Simulation Waveform](docs/waveform.png)

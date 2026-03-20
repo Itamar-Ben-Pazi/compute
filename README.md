@@ -19,7 +19,7 @@ The system was verified using a self-checking testbench (`tb_Top.v`). The testbe
 ### Testbench Console Output
 The testbench logs `[PASS]` or `[FAIL]` results directly to the console, validating accurate logic and state transitions:
 
-![Testbench Output](docs/test_results.png)
+![Testbench Output](docs/test_result.png)
 
 ### Simulation Waveform
 The following waveform demonstrates successful state transitions, arithmetic operations, and flag assertions (negative result and overflow error):
